@@ -1,0 +1,26 @@
+# Core RAG and Embedding Libraries
+llama-index-core>=0.10.1
+llama-index-embeddings-huggingface>=0.1.4
+llama-index-finetuning>=0.1.2
+llama-index>=0.10.0
+
+# Sentence Transformers for Fine-tuning
+sentence-transformers>=2.2.2
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Progress Bars
+tqdm>=4.65.0
+
+# Utilities
+python-dotenv>=1.0.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Type Checking
+mypy>=1.5.0
+

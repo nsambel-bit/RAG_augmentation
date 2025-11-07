@@ -1,0 +1,20 @@
+The Andromeda Galaxy is the closest large galaxy to the Milky Way, located about 2.5 million light-years away. It is the largest galaxy of the Local Group, which also contains the Triangulum Galaxy and about 50 smaller galaxies. Andromeda is on a collision course with the Milky Way, a galactic event expected to occur in about 4.5 billion years.
+
+The Local Group is a collection of galaxies that includes our own Milky Way, the Andromeda Galaxy, and approximately 54 other smaller galaxies. This group spans a diameter of about 10 million light-years and is part of the larger Virgo Supercluster. The gravitational interactions between galaxies in the Local Group shape their evolution and movement through space.
+
+Black holes are regions of spacetime where gravity is so strong that nothing, not even light, can escape from them. They form when massive stars collapse at the end of their life cycles. Supermassive black holes, millions to billions of times the mass of the Sun, are found at the centers of most large galaxies, including our Milky Way. The black hole at the center of the Milky Way is called Sagittarius A*.
+
+Dark matter is a mysterious form of matter that does not emit, absorb, or reflect light, making it invisible to electromagnetic radiation. Scientists infer its existence from its gravitational effects on visible matter, radiation, and the structure of the universe. Dark matter is thought to make up about 85% of the total matter in the universe and about 27% of the universe's total mass-energy content.
+
+The cosmic microwave background (CMB) is thermal radiation left over from the time of recombination in Big Bang cosmology. It is a faint glow of light that fills the universe, providing a snapshot of the universe when it was only 380,000 years old. The CMB has a temperature of about 2.7 Kelvin and is remarkably uniform across the sky, with only tiny fluctuations that reveal important information about the early universe.
+
+Exoplanets are planets that orbit stars outside our solar system. The first confirmed detection of an exoplanet orbiting a Sun-like star was made in 1995. Since then, thousands of exoplanets have been discovered using various methods, including the transit method and radial velocity measurements. Some exoplanets are located in the habitable zone of their stars, where conditions might be suitable for liquid water and potentially life.
+
+The Hubble Space Telescope, launched in 1990, has revolutionized our understanding of the universe. It orbits Earth at an altitude of about 547 kilometers and has made over 1.5 million observations. Hubble has helped astronomers determine the age of the universe, observe the formation of stars and galaxies, and discover exoplanets. Its images have become iconic, inspiring public interest in astronomy and space exploration.
+
+Neutron stars are the collapsed cores of massive stars that have undergone supernova explosions. They are incredibly dense, with a mass greater than the Sun compressed into a sphere only about 20 kilometers in diameter. A teaspoon of neutron star material would weigh about 10 million tons on Earth. Some neutron stars, called pulsars, emit beams of electromagnetic radiation that can be detected as pulses when they rotate.
+
+The Big Bang theory is the prevailing cosmological model that describes the universe's expansion from an initial state of high density and temperature. According to this theory, the universe began about 13.8 billion years ago and has been expanding ever since. The theory is supported by multiple lines of evidence, including the cosmic microwave background, the abundance of light elements, and the observed expansion of the universe.
+
+Gravitational waves are ripples in spacetime caused by some of the most violent and energetic processes in the universe, such as colliding black holes or neutron stars. Predicted by Albert Einstein in 1916 as part of his general theory of relativity, gravitational waves were first directly detected in 2015 by the LIGO observatory. This discovery opened a new way to observe the universe and confirmed a major prediction of Einstein's theory.
+

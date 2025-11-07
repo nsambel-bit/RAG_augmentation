@@ -1,0 +1,77 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# PyTest
+.pytest_cache/
+.coverage
+htmlcov/
+*.cover
+.hypothesis/
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Project Specific
+# Fine-tuned models
+finetuned_bge/
+custom_finetuned_model/
+*.bin
+*.safetensors
+
+# Outputs
+outputs/
+*.csv
+synthetic_qa_dataset.json
+custom_dataset.json
+
+# Logs
+*.log
+
+# Data files (uncomment if you want to ignore data)
+# data/
+
+# Temporary files
+*.tmp
+tmp/
+temp/
+
